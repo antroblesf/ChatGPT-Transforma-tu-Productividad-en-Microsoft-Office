@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estructura de Curso Optimizada</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+    line-height: 1.7;
+    margin: 0;
+    padding: 2em;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2.5em;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  }
+
+  h2 {
+    font-size: 1.8em;
+    color: #212529;
+    text-align: center;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 0.5em;
+    margin-bottom: 0.5em;
+  }
+  
+  .course-title {
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    font-size: 1.2em;
+    color: #6c757d;
+    margin-bottom: 2.5em;
+  }
+
+  .course-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  .course-table th, .course-table td {
+    padding: 1.5em 1.2em;
+    vertical-align: top;
+    border: 1px solid #dee2e6;
+  }
+
+  .course-table thead {
+    background-color: #343a40;
+    color: #ffffff;
+  }
+
+  .course-table th {
+    font-size: 0.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .module-title {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #0056b3;
+  }
+
+  .topic-list {
+      padding-left: 20px;
+      margin-top: 1em;
+  }
+  
+  .topic-list li {
+      margin-bottom: 0.8em;
+  }
+  
+  .logic {
+      margin-top: 1.5em;
+      font-style: italic;
+      color: #495057;
+      font-size: 0.95em;
+      border-left: 3px solid #0056b3;
+      padding-left: 15px;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Estructura del Curso en 4 Módulos</h2>
+  <span class="course-title">ChatGPT: Transforma tu Productividad en Microsoft Office</span>
+
+  <table class="course-table">
+    <thead>
+      <tr>
+        <th style="width:28%;">Módulo Propuesto</th>
+        <th style="width:72%;">Temario Principal del Módulo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <span class="module-title">Módulo 1: <br>Fundamentos y Comunicación Inteligente</span>
+        </td>
+        <td>
+          <ul class="topic-list">
+            <li><b>Introducción a los LLMs:</b> Qué son, cómo funcionan (Tokenización) y qué es ChatGPT.</li>
+            <li><b>Primeros Pasos:</b> Creación de cuenta y personalización de respuestas.</li>
+            <li><b>El Arte del Prompting:</b> Aprende a preguntar con el proceso CETO.</li>
+            <li><b>Técnicas Avanzadas de Prompts:</b> Zero-Shot, One-Shot y uso de plantillas.</li>
+            <li><b>Prompts Secuenciales y Reforzados</b> para perfeccionar la precisión de la IA.</li>
+          </ul>
+          <p class="logic"><strong>Lógica:</strong> Este módulo sienta las bases. Se parte del concepto teórico y se avanza hasta dominar la habilidad clave: cómo comunicarse eficazmente con la IA.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <span class="module-title">Módulo 2: <br>Automatización de Tareas y Documentos Profesionales</span>
+        </td>
+        <td>
+          <ul class="topic-list">
+            <li><b>Productividad en la Oficina:</b> Automatización de emails, resúmenes y traducciones.</li>
+            <li><b>Creación de Contenido:</b> Redacción para blogs, boletines y propuestas de negocio.</li>
+            <li><b>Planificación y Gestión:</b> Uso de ChatGPT para organizar eventos e itinerarios.</li>
+            <li><b>Dominio de Microsoft Word:</b> Corrección y edición de textos para máxima claridad.</li>
+            <li><b>Integración con Word:</b> Uso de plugins para generar, analizar y resumir informes.</li>
+          </ul>
+          <p class="logic"><strong>Lógica:</strong> Se enfoca en la comunicación escrita. Se aplican las habilidades de prompting para resolver las tareas de texto más comunes del entorno profesional, integrándolas en Word.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <span class="module-title">Módulo 3: <br>Análisis de Datos y Creación de Asistentes IA</span>
+        </td>
+        <td>
+          <ul class="topic-list">
+            <li><b>ChatGPT para Excel:</b> Mejora de eficiencia en fórmulas y limpieza de datos.</li>
+            <li><b>Automatización Avanzada en Excel:</b> Creación automática de Macros.</li>
+            <li><b>Conexión con la API de OpenAI</b> para optimizar y escalar el uso de Excel.</li>
+            <li><b>Introducción a los GPTs:</b> Qué son y cómo usar asistentes personalizados (ej. Data Analyst).</li>
+            <li><b>Creación de tu Propio GPT:</b> Desarrolla un asistente con conocimiento extendido.</li>
+          </ul>
+          <p class="logic"><strong>Lógica:</strong> Este módulo se centra en los datos. Se progresa desde potenciar Excel con IA hasta el paso final de crear una herramienta de IA personalizada (un GPT) para el análisis.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <span class="module-title">Módulo 4: <br>Producción Multimedia y Presentaciones de Impacto</span>
+        </td>
+        <td>
+          <ul class="topic-list">
+            <li><b>Generación de Imágenes con IA:</b> Creación y edición de recursos visuales con DALL-E.</li>
+            <li><b>Diseño Gráfico Simplificado:</b> Creación de logos profesionales para tus proyectos.</li>
+            <li><b>Preparación del Contenido:</b> Uso de ChatGPT para estructurar el guion de diapositivas.</li>
+            <li><b>Diseño de Presentaciones:</b> Creación de portadas con Canva y estilos para PowerPoint.</li>
+            <li><b>Automatización de PowerPoint:</b> Uso de Macros y GPTs para crear presentaciones completas.</li>
+          </ul>
+          <p class="logic"><strong>Lógica:</strong> El módulo final se dedica a la comunicación visual. Se aprende a crear los activos gráficos y luego a integrarlos en presentaciones profesionales y automatizadas.</p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
